@@ -3,6 +3,16 @@
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { createClient } from "@/lib/supabase/server";
+import { searchBooks, type BookSearchResult } from "@/lib/book-search";
+
+// 관리자 도서 검색 — 신간 등록 시 표지/메타데이터 자동 입력용.
+// 검색 자체는 외부 도서 API라 민감하지 않지만, 관리자 화면 전용이므로 가드를 둔다.
+export async function adminSearchBooks(query: string): Promise<BookSearchResult[]> {
+  await requireAdmin();
+  const q = (query || "").trim();
+  if (!q) return [];
+  return searchBooks(q, undefined, 12);
+}
 
 async function requireAdmin() {
   const sb = await createClient();
@@ -49,6 +59,9 @@ export async function createBook(formData: FormData) {
     cover_bg: String(formData.get("cover_bg") || "linear-gradient(180deg, #FFE6B8 0%, #F4A582 100%)"),
     cover_art: String(formData.get("cover_art") || "cloud-bread"),
     cover_title_color: String(formData.get("cover_title_color") || "#4A382B"),
+    cover_image: String(formData.get("cover_image") || "").trim() || null,
+    isbn: String(formData.get("isbn") || "").trim() || null,
+    publisher: String(formData.get("publisher") || "").trim() || null,
     synopsis_lead: String(formData.get("synopsis_lead") || ""),
     synopsis_body: String(formData.get("synopsis_body") || ""),
     charms,

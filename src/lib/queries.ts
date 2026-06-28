@@ -30,11 +30,18 @@ function rowToBook(r: any): Book {
     author: r.author,
     age: r.age ?? [],
     theme: r.theme ?? "",
-    cover: { bg: r.cover_bg, art: r.cover_art, titleColor: r.cover_title_color },
+    cover: {
+      bg: r.cover_bg,
+      art: r.cover_art,
+      titleColor: r.cover_title_color,
+      image: r.cover_image ?? null,
+    },
     synopsis: { lead: r.synopsis_lead ?? "", body: r.synopsis_body ?? "" },
     pages: r.pages ?? [],
     charms: r.charms ?? [],
     tip: r.tip ?? "",
+    isbn: r.isbn ?? null,
+    publisher: r.publisher ?? null,
   };
 }
 

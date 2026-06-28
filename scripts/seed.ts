@@ -35,11 +35,14 @@ async function main() {
     cover_bg: b.cover.bg,
     cover_art: b.cover.art,
     cover_title_color: b.cover.titleColor,
+    cover_image: b.cover.image ?? null,
     synopsis_lead: b.synopsis.lead,
     synopsis_body: b.synopsis.body,
     pages: b.pages,
     charms: b.charms,
     tip: b.tip,
+    isbn: b.isbn ?? null,
+    publisher: b.publisher ?? null,
     sort_order: i,
   }));
   const r1 = await db.from("books").upsert(books);

@@ -22,6 +22,8 @@ export interface Book {
     bg: string;
     art: CoverArtType;
     titleColor: string;
+    // 도서 API로 가져온 실제 표지 이미지 URL. 있으면 SVG 대신 이 이미지를 씀.
+    image?: string | null;
   };
   synopsis: {
     lead: string;
@@ -30,6 +32,9 @@ export interface Book {
   pages: BookPage[];
   charms: string[];
   tip: string;
+  // 도서 API 보강 메타데이터 (선택)
+  isbn?: string | null;
+  publisher?: string | null;
 }
 
 export type ColumnBlock =

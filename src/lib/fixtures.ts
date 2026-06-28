@@ -30,7 +30,7 @@ export const BOOKS: Book[] = [
     author: "백희나",
     age: ["3-5세", "5-7세"],
     theme: "가족",
-    cover: { bg: "linear-gradient(180deg, #FFE6B8 0%, #F4A582 100%)", art: "cloud-bread", titleColor: "#5C3327" },
+    cover: { bg: "linear-gradient(180deg, #FFE6B8 0%, #F4A582 100%)", art: "cloud-bread", titleColor: "#5C3327" , image: "https://t1.daumcdn.net/lbook/image/5326748?timestamp=20230510140830" },
     synopsis: {
       lead: "비 오는 날, 구름이 살짝 내려와 나무 꼭대기에 걸렸어요.",
       body: "고양이 남매가 그 구름을 따다 엄마에게 가져갑니다. 엄마는 구름을 반죽해 따끈한 빵을 굽고, 빵을 먹은 형제는 하늘 위로 두둥실 떠올라요. 출근길에 아침을 거른 아빠를 찾아 도시락을 배달하러 가는 여정 속에서, 가족의 다정함과 일상의 작은 마법이 폭신하게 펼쳐집니다.",
@@ -46,6 +46,8 @@ export const BOOKS: Book[] = [
       "아이가 '날아오르는 상상'을 마음껏 펼치도록 도와줘요",
     ],
     tip: "빵 굽는 날 함께 읽어보세요. 책 속의 구름빵을 같이 만들어 먹으면 책이 오감의 기억으로 남습니다.",
+    isbn: "9791170283836",
+    publisher: "한솔수북",
   },
   {
     id: "candy",
@@ -53,7 +55,7 @@ export const BOOKS: Book[] = [
     author: "백희나",
     age: ["5-7세", "초등저"],
     theme: "마음",
-    cover: { bg: "linear-gradient(160deg, #B8DCEB 0%, #F4C0D1 100%)", art: "candy", titleColor: "#3F2E4F" },
+    cover: { bg: "linear-gradient(160deg, #B8DCEB 0%, #F4C0D1 100%)", art: "candy", titleColor: "#3F2E4F" , image: "https://t1.daumcdn.net/lbook/image/6591149?timestamp=20260212121605" },
     synopsis: {
       lead: "혼자 노는 것을 좋아한다고 말하는 동동이는, 사실 외로워요.",
       body: "어느 날 문방구에서 산 알록달록한 사탕들. 사탕 하나를 입에 넣을 때마다 누군가의 마음이 들려옵니다. 늙은 강아지의 미안함, 잔소리하는 아빠의 사랑, 떠난 할머니의 안부까지. 입 안에서 녹아 사라지는 사탕처럼 짧지만 또렷한 마음의 목소리를 듣는 이야기.",
@@ -69,6 +71,8 @@ export const BOOKS: Book[] = [
       "엄마 아빠가 함께 읽으면 더 진하게 느껴지는 책",
     ],
     tip: "아이에게 '오늘 들은 마음의 소리'를 그림으로 그려보게 해보세요. 평소 표현 못하는 감정이 종이 위로 살며시 나옵니다.",
+    isbn: "9791198610614",
+    publisher: "스토리보울",
   },
   {
     id: "doll-poop",
@@ -76,7 +80,7 @@ export const BOOKS: Book[] = [
     author: "권정생",
     age: ["3-5세", "5-7세"],
     theme: "자아",
-    cover: { bg: "linear-gradient(180deg, #C9D9B5 0%, #E8C794 100%)", art: "doll-poop", titleColor: "#4B6E32" },
+    cover: { bg: "linear-gradient(180deg, #C9D9B5 0%, #E8C794 100%)", art: "doll-poop", titleColor: "#4B6E32" , image: "https://t1.daumcdn.net/lbook/image/1243255?timestamp=20260609110801" },
     synopsis: {
       lead: "골목 한 구석에 떨어진 강아지 똥. 모두가 더럽다며 외면합니다.",
       body: '참새도, 흙덩이도 자기를 무시하자 강아지 똥은 슬퍼져요. 그러던 어느 날 봄비를 맞고 민들레 싹이 그를 부릅니다. "네가 있어야 내가 꽃을 피울 수 있어." 보잘것없다고 여겨지던 존재가 누군가에게는 더없이 소중한 양분이 되는, 작고 아름다운 발견의 이야기.',
@@ -92,6 +96,8 @@ export const BOOKS: Book[] = [
       "자연 그림의 결이 살아있는 수채화 일러스트",
     ],
     tip: "산책길에 강아지 똥, 떨어진 잎, 작은 돌멩이를 함께 관찰해보세요. '쓸모'에 대한 대화가 자연스럽게 시작됩니다.",
+    isbn: "9788986621136",
+    publisher: "길벗어린이",
   },
   {
     id: "moon-hello",
@@ -99,7 +105,7 @@ export const BOOKS: Book[] = [
     author: "하야시 아키코",
     age: ["0-2세", "3-5세"],
     theme: "잠자리",
-    cover: { bg: "linear-gradient(180deg, #2D3F66 0%, #647BA8 100%)", art: "moon-hello", titleColor: "#FFE6B8" },
+    cover: { bg: "linear-gradient(180deg, #2D3F66 0%, #647BA8 100%)", art: "moon-hello", titleColor: "#FFE6B8" , image: "https://t1.daumcdn.net/lbook/image/975158?timestamp=20260404110731" },
     synopsis: {
       lead: "지붕 위로 달님이 둥실, 떠올라요.",
       body: "고양이도 깜짝, 구름이 몰려와 달님을 가려도 깜짝. 짧고 단순한 장면이 반복되는 사이, 아기는 '안녕'을 배우고 '잘 자'를 배웁니다. 잠들기 직전의 마음을 가만히 다독여주는, 영아기 부모에게 오래 사랑받는 단단한 클래식.",
@@ -115,6 +121,8 @@ export const BOOKS: Book[] = [
       "반복 어휘로 말문이 트이는 시기에 효과적",
     ],
     tip: "매일 밤 같은 시간, 같은 톤으로 읽어주세요. 책이 곧 '잘 자' 신호가 됩니다.",
+    isbn: "9788970940564",
+    publisher: "한림출판사",
   },
   {
     id: "monsters",
@@ -122,7 +130,7 @@ export const BOOKS: Book[] = [
     author: "모리스 샌닥",
     age: ["5-7세", "초등저"],
     theme: "상상",
-    cover: { bg: "linear-gradient(180deg, #5B7A4A 0%, #8FAE6B 100%)", art: "monsters", titleColor: "#FFFDF7" },
+    cover: { bg: "linear-gradient(180deg, #5B7A4A 0%, #8FAE6B 100%)", art: "monsters", titleColor: "#FFFDF7" , image: "https://t1.daumcdn.net/lbook/image/647366?timestamp=20260225110838" },
     synopsis: {
       lead: "맥스는 엄마에게 혼나고 방에 갇혀버렸어요. 그런데… 방이 숲이 되었어요.",
       body: "바다를 건너 도착한 곳은 괴물들이 사는 나라. 무서운 이빨과 발톱을 가진 괴물들도 맥스 앞에서 무릎을 꿇어요. 한바탕 신나게 뛰놀던 맥스가 결국 돌아가고 싶어진 곳은, 따뜻한 저녁밥이 차려진 우리 집. 분노와 사랑이 한 페이지 위에 함께 살 수 있다는 걸 보여주는 명작.",
@@ -138,6 +146,8 @@ export const BOOKS: Book[] = [
       "'그래도 사랑받고 있어'라는 위로가 마지막 한 컷에",
     ],
     tip: "아이가 짜증을 부린 날 저녁에 펼쳐보세요. 책이 끝날 때 '맥스도 그랬대' 한 마디면 충분합니다.",
+    isbn: "9788952782748",
+    publisher: "시공주니어",
   },
   {
     id: "apple-thud",
@@ -145,7 +155,7 @@ export const BOOKS: Book[] = [
     author: "다다 히로시",
     age: ["0-2세", "3-5세"],
     theme: "리듬",
-    cover: { bg: "linear-gradient(180deg, #F4A88A 0%, #E26B4F 100%)", art: "apple", titleColor: "#FFFDF7" },
+    cover: { bg: "linear-gradient(180deg, #F4A88A 0%, #E26B4F 100%)", art: "apple", titleColor: "#FFFDF7" , image: "https://t1.daumcdn.net/lbook/image/589982?timestamp=20250802111029" },
     synopsis: {
       lead: "쿵! 큰 사과가 떨어졌어요.",
       body: "사과 한 알이 떨어지자 두더지가 와요. 한 입, 또 한 입. 토끼도 오고, 다람쥐도 오고, 곰도 와요. 모두가 와도 사과는 여전히 크고, 모두 배불리 먹어요. 아주 짧고 단순하지만, 함께 나누어 먹는 풍요로움이 따뜻하게 전해지는 0-3세 인생책.",
@@ -161,14 +171,16 @@ export const BOOKS: Book[] = [
       "강렬한 빨강이 시각 발달기 아이에게 좋은 자극",
     ],
     tip: "낭독할 때 '쿵'에서 한 번 멈춰주세요. 아이가 다음 페이지를 기대하는 호흡이 생깁니다.",
+    isbn: "9788943306090",
+    publisher: "보림",
   },
   {
     id: "where-are-you",
-    title: "어디 갔을까, 나의 한쪽은",
+    title: "어디로 갔을까, 나의 한쪽은",
     author: "쉘 실버스타인",
     age: ["5-7세", "초등저"],
     theme: "삶",
-    cover: { bg: "linear-gradient(180deg, #FBF4E6 0%, #E0CDA8 100%)", art: "circle", titleColor: "#5C3327" },
+    cover: { bg: "linear-gradient(180deg, #FBF4E6 0%, #E0CDA8 100%)", art: "circle", titleColor: "#5C3327" , image: "https://t1.daumcdn.net/lbook/image/574878?timestamp=20240417113536" },
     synopsis: {
       lead: "한쪽이 떨어져 나간 동그라미가, 자기 한쪽을 찾아 길을 떠나요.",
       body: "흑백의 단순한 선과 한 문장씩의 시. 동그라미는 완벽한 한쪽을 찾아 헤매며 풍경을 만나고, 친구를 만나고, 노래를 부릅니다. 완벽함이 행복일까, 부족한 채 흘러가는 시간이 행복일까. 어른과 아이가 같은 페이지에서 다른 마음을 갖게 되는 책.",
@@ -184,6 +196,8 @@ export const BOOKS: Book[] = [
       "어른이 더 오래 곱씹게 되는 책",
     ],
     tip: "책을 다 읽고 '엄마는 어떨 때가 행복해?' 물어보세요. 아이가 듣고 싶었던 답이 거기 있습니다.",
+    isbn: "9788941971436",
+    publisher: "분도출판사",
   },
   {
     id: "bear-hunt",
@@ -191,7 +205,7 @@ export const BOOKS: Book[] = [
     author: "마이클 로젠",
     age: ["3-5세", "5-7세"],
     theme: "모험",
-    cover: { bg: "linear-gradient(160deg, #9BB5C9 0%, #4F6F87 100%)", art: "bear-hunt", titleColor: "#FFFDF7" },
+    cover: { bg: "linear-gradient(160deg, #9BB5C9 0%, #4F6F87 100%)", art: "bear-hunt", titleColor: "#FFFDF7" , image: "https://t1.daumcdn.net/lbook/image/646187?timestamp=20250702153900" },
     synopsis: {
       lead: "우리는 곰을 잡으러 가요. 멋진 곰을 잡으러 가요!",
       body: "긴 풀밭, 깊은 강, 진흙탕, 어두운 숲, 눈보라. 가족 모두가 한 줄로 서서 위험한 풍경을 건너갑니다. 그리고 동굴 속에서 만난 진짜 곰! 후다닥 도망쳐 돌아와 이불 속에 숨는 마지막 컷이 아이들에게는 까르르 웃음을, 어른에게는 묘한 안도감을 줍니다.",
@@ -207,6 +221,8 @@ export const BOOKS: Book[] = [
       "아이와 한 줄로 서서 액션으로 따라할 수 있어요",
     ],
     tip: "거실에서 책 속 동작을 따라하며 읽어보세요. '발을 동동, 첨벙첨벙'이 운동이 됩니다.",
+    isbn: "9788952782670",
+    publisher: "시공주니어",
   },
   {
     id: "cat-million",
@@ -214,7 +230,7 @@ export const BOOKS: Book[] = [
     author: "사노 요코",
     age: ["초등저", "전 연령"],
     theme: "사랑",
-    cover: { bg: "linear-gradient(180deg, #3A4A6B 0%, #7B5BA5 100%)", art: "cat", titleColor: "#FFE6B8" },
+    cover: { bg: "linear-gradient(180deg, #3A4A6B 0%, #7B5BA5 100%)", art: "cat", titleColor: "#FFE6B8" , image: "https://t1.daumcdn.net/lbook/image/615226?timestamp=20250314113803" },
     synopsis: {
       lead: "100만 번을 살고 100만 번을 죽은 멋진 얼룩고양이가 있었어요.",
       body: "고양이는 한 번도 울지 않았어요. 임금님의, 뱃사람의, 마술사의 고양이로 살아도 마찬가지였죠. 그러던 어느 날 처음으로 누군가를 사랑하게 되고, 그 작고 하얀 고양이가 떠난 날 100만 번 만에 처음으로 운 그 고양이의 이야기. 사랑은 한 번이면 충분하다는 어른 동화.",
@@ -230,6 +246,8 @@ export const BOOKS: Book[] = [
       "한 번 읽으면 잊히지 않는 강렬한 마지막 장면",
     ],
     tip: "아이가 좀 더 큰 후에도 책장에 꽂아두세요. 청소년기 아이에게 다시 읽어주면 다른 책이 됩니다.",
+    isbn: "9788949110851",
+    publisher: "비룡소",
   },
   {
     id: "very-hungry",
@@ -237,7 +255,7 @@ export const BOOKS: Book[] = [
     author: "에릭 칼",
     age: ["0-2세", "3-5세"],
     theme: "성장",
-    cover: { bg: "linear-gradient(180deg, #6FB07F 0%, #E48A5E 100%)", art: "caterpillar", titleColor: "#FFFDF7" },
+    cover: { bg: "linear-gradient(180deg, #6FB07F 0%, #E48A5E 100%)", art: "caterpillar", titleColor: "#FFFDF7" , image: "https://t1.daumcdn.net/lbook/image/976352?timestamp=20230216151437" },
     synopsis: {
       lead: "달빛 아래, 작은 알 하나에서 애벌레가 깨어났어요.",
       body: "월요일에 사과 하나, 화요일에 배 두 개, 수요일에 자두 세 개… 일주일 동안 무엇이든 먹어치우는 애벌레. 마지막에 고치를 짓고, 마침내 알록달록한 나비가 되는 변화의 이야기. 숫자, 요일, 음식, 색깔까지 한 권에 담은 영아기 필독서.",
@@ -253,6 +271,8 @@ export const BOOKS: Book[] = [
       "숫자·요일·색·동물·음식이 한 권에 다 담겨요",
     ],
     tip: "각 페이지에서 멈춰 음식 이름을 천천히 짚어주세요. 어휘 폭발기 아이에게 보물 같은 페이지가 됩니다.",
+    isbn: "9788970983554",
+    publisher: "더큰컴퍼니",
   },
   {
     id: "i-love-you-moon",
@@ -260,7 +280,7 @@ export const BOOKS: Book[] = [
     author: "샘 맥브래트니",
     age: ["3-5세", "5-7세"],
     theme: "사랑",
-    cover: { bg: "linear-gradient(180deg, #C7DEE8 0%, #E8B65A 100%)", art: "rabbits", titleColor: "#4A382B" },
+    cover: { bg: "linear-gradient(180deg, #C7DEE8 0%, #E8B65A 100%)", art: "rabbits", titleColor: "#4A382B" , image: "https://t1.daumcdn.net/lbook/image/1250960?timestamp=20251121110848" },
     synopsis: {
       lead: '"내가 아빠를 얼마나 사랑하는지 아세요?" 작은 토끼가 물어요.',
       body: "양팔을 벌려, 뒷발로 서서, 하늘 끝까지. 작은 토끼가 보여주는 사랑은 큰 토끼가 더 큰 사랑으로 받아쳐요. '저 달까지 사랑해요'라는 마지막 한 마디가 잠든 작은 토끼를 안고 큰 토끼가 속삭이는 '저 달까지, 그리고 다시 돌아오는 만큼.' 잠자리 단골 책.",
@@ -276,6 +296,8 @@ export const BOOKS: Book[] = [
       "엄마 버전, 아빠 버전 모두 있어 가족이 골라 읽기 좋아요",
     ],
     tip: "마지막 페이지를 읽고 책을 덮은 뒤, 아이를 꼭 안고 같은 표현을 따라해보세요.",
+    isbn: "9788987499253",
+    publisher: "베틀북",
   },
   {
     id: "watermelon-pool",
@@ -283,7 +305,7 @@ export const BOOKS: Book[] = [
     author: "안녕달",
     age: ["3-5세", "5-7세"],
     theme: "여름",
-    cover: { bg: "linear-gradient(180deg, #6FB07F 0%, #ED7E5C 100%)", art: "watermelon", titleColor: "#FFFDF7" },
+    cover: { bg: "linear-gradient(180deg, #6FB07F 0%, #ED7E5C 100%)", art: "watermelon", titleColor: "#FFFDF7" , image: "https://t1.daumcdn.net/lbook/image/533265?timestamp=20260514110927" },
     synopsis: {
       lead: "한여름, 잘 익은 수박을 쩍! 갈라요.",
       body: "수박을 가르자 그 안이 수영장이 되어요. 아이들이 풍덩풍덩 뛰어들고, 수박씨를 발판 삼아 다이빙도 하고요. 수박 한 통 속에서 펼쳐지는 작고 시원한 여름. 무더운 오후에 펼치면 책장 너머로 정말 시원한 바람이 부는 것 같은 마법 같은 그림책.",
@@ -299,6 +321,8 @@ export const BOOKS: Book[] = [
       "장면 하나하나가 캘리그라피처럼 마음에 새겨져요",
     ],
     tip: "한여름에 진짜 수박을 자르기 직전 펼쳐 읽어주세요. 책과 현실이 이어지는 순간을 아이가 오래 기억합니다.",
+    isbn: "9788936446819",
+    publisher: "창비",
   },
 ];
 
