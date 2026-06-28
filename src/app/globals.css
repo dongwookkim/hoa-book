@@ -494,7 +494,7 @@ button { font-family: inherit; cursor: pointer; }
   content: ""; position: absolute; top: 0; bottom: 0; left: 4px; width: 1px;
   background: rgba(255,255,255,0.3);
 }
-.book-cover-photo { display: block; }
+.book-cover-photo { display: block; background: transparent; box-shadow: none; }
 .book-cover-photo img {
   width: 100%; height: 100%; object-fit: contain; display: block;
 }

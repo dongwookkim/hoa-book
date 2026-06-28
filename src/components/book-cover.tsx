@@ -8,7 +8,7 @@ export default function BookCover({ book }: { book: Book }) {
   // 실제 표지 이미지가 있으면 그대로 노출 (표지에 제목/저자가 이미 인쇄됨)
   if (cover) {
     return (
-      <div className="book-cover book-cover-photo" style={{ background: book.cover.bg }}>
+      <div className="book-cover book-cover-photo">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={cover}
